@@ -1,0 +1,14 @@
+RefAngleMort,TechniqueID,TechniqueName,Tactic,CollectePresente,RegleActive,Statut,LogSourceNecessaire
+AC-1,T1566.001,Phishing: Spearphishing Attachment,Initial Access,Non,Non,Angle mort (log absent),Logs passerelle Email (SEG)
+-,T1059.005,Visual Basic (VBS),Execution,Oui,Oui,Detectee,Sysmon EventID 1 / Security 4688
+-,T1059.001,PowerShell,Execution,Oui,Oui,Detectee,Sysmon EventID 1 / PowerShell 4104
+AD-1,T1059.003,Windows Command Shell (cmd.exe),Execution,Oui,Non,Angle mort (regle manquante),Sysmon EventID 1 / Security 4688
+-,T1569.002,System Services: Service Execution (PsExec),Execution,Oui,Oui,Detectee,System EventID 7045 / Security 4697
+AC-2,T1053.005,Scheduled Task/Job,Persistence,Non,Non,Angle mort (log absent),Security EventID 4698
+-,T1027,Obfuscated Files or Information (-enc Base64),Defense Evasion,Oui,Oui,Detectee,Sysmon EventID 1 (CommandLine)
+AD-2,T1562.001,Impair Defenses (Bypass AMSI / Logging),Defense Evasion,Oui,Non,Angle mort (regle manquante),PowerShell Script Block 4104
+-,T1003.001,OS Credential Dumping: LSASS Memory,Credential Access,Oui,Oui,Detectee,Sysmon EventID 10 (ProcessAccess)
+AC-3,T1110,Brute Force,Credential Access,Non,Non,Angle mort (log absent),Security EventID 4625
+-,T1033,System Owner/User Discovery (whoami),Discovery,Oui,Oui,Detectee,Sysmon EventID 1 / Security 4688
+-,T1021.002,Remote Services: SMB / Admin Shares & RPC,Lateral Movement,Oui,Oui,Detectee,Security 4624 / Sysmon EventID 3
+AD-3,T1071.001,Application Layer Protocol: Web Protocols (C2 HTTP),Command and Control,Oui,Non,Angle mort (regle manquante),Sysmon EventID 3 (NetworkConnect)
