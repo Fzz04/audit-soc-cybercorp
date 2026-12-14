@@ -1,0 +1,14 @@
+﻿title: PowerShell lance par wscript ou cmd
+id: cybercorp-rule-03
+level: high
+mitre_attack:
+  tactic: Execution
+  technique_id: T1059.001
+  technique_name: PowerShell
+detection:
+  selection:
+    EventID: 1
+    Image_contains: powershell.exe
+    ParentImage_contains_any:
+      - wscript.exe
+      - cmd.exe

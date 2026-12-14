@@ -1,0 +1,12 @@
+﻿title: Execution de script Visual Basic (VBS)
+id: cybercorp-rule-01
+level: medium
+mitre_attack:
+  tactic: Execution
+  technique_id: T1059.005
+  technique_name: Visual Basic
+detection:
+  selection:
+    EventID: 1
+    Image_contains: wscript.exe
+    CommandLine_contains: .vbs

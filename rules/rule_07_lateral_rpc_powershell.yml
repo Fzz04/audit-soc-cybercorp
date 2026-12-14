@@ -1,0 +1,14 @@
+﻿title: Connexion reseau PowerShell vers ports RPC ou SMB
+id: cybercorp-rule-07
+level: high
+mitre_attack:
+  tactic: Lateral Movement
+  technique_id: T1021.002
+  technique_name: Remote Services - SMB/Windows Admin Shares
+detection:
+  selection:
+    EventID: 3
+    Image_contains: powershell.exe
+    DestinationPort_in:
+      - 135
+      - 445

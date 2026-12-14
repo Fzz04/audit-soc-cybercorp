@@ -1,0 +1,11 @@
+﻿title: Decouverte utilisateur via whoami.exe
+id: cybercorp-rule-04
+level: low
+mitre_attack:
+  tactic: Discovery
+  technique_id: T1033
+  technique_name: System Owner/User Discovery
+detection:
+  selection:
+    EventID: 1
+    Image_contains: whoami.exe

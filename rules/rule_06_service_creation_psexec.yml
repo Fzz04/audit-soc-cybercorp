@@ -1,0 +1,12 @@
+﻿title: Creation d'un nouveau service Windows
+id: cybercorp-rule-06
+level: high
+mitre_attack:
+  tactic: Execution
+  technique_id: T1569.002
+  technique_name: System Services - Service Execution
+detection:
+  selection:
+    EventID_in:
+      - 7045
+      - 4697

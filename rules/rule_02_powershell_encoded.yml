@@ -1,0 +1,15 @@
+﻿title: Commande PowerShell encodee en Base64 (-enc)
+id: cybercorp-rule-02
+level: high
+mitre_attack:
+  tactic: Defense Evasion
+  technique_id: T1027
+  technique_name: Obfuscated Files or Information
+detection:
+  selection:
+    EventID: 1
+    Image_contains: powershell.exe
+    CommandLine_contains_any:
+      - " -enc "
+      - " -e "
+      - " -EncodedCommand "

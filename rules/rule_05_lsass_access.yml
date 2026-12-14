@@ -1,0 +1,11 @@
+﻿title: Acces a la memoire de lsass.exe
+id: cybercorp-rule-05
+level: critical
+mitre_attack:
+  tactic: Credential Access
+  technique_id: T1003.001
+  technique_name: OS Credential Dumping - LSASS Memory
+detection:
+  selection:
+    EventID: 10
+    TargetImage_contains: lsass.exe
