@@ -1,0 +1,5 @@
+IncidentID,CorrelationRule,Title,Severity,Hostname,StartTime,EndTime,Techniques
+INC-01,CORR-01,Acces aux identifiants (LSASS Memory Dump via PowerShell),Critical,WORKSTATION5.theshire.local,2020-08-07 14:32:22.751000+00:00,2020-08-07 14:35:26.113000+00:00,"T1003.001, T1059.001"
+INC-02,CORR-03,Execution initiale VBS/PowerShell et reconnaissance systeme,High,WORKSTATION5.theshire.local,2020-09-04 20:09:55.035000+00:00,2020-09-04 20:10:49.124000+00:00,"T1059.005, T1059.001, T1027, T1033"
+INC-03,CORR-01,Acces aux identifiants (LSASS Memory Dump via PowerShell),Critical,WORKSTATION6.theshire.local,2020-09-20 16:16:07.015000+00:00,2020-09-20 16:18:21.475000+00:00,"T1003.001, T1059.001"
+INC-04,CORR-02,Mouvement lateral et execution de service distant (PsExec/RPC),High,WORKSTATION6.theshire.local,2020-09-20 16:16:07.015000+00:00,2020-09-20 16:18:21.475000+00:00,"T1569.002, T1021.002"

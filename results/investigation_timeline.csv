@@ -1,0 +1,25 @@
+Step,Timestamp,Hostname,SourceDataset,Tactic,TechniqueID,RuleID,RuleTitle,Level,Process
+1,2020-09-04 20:09:55.035,WORKSTATION5.theshire.local,empire_launcher_vbs_2020-09-04160940.json,Execution,T1059.005,cybercorp-rule-01,Execution de script Visual Basic (VBS),medium,C:\Windows\System32\wscript.exe
+2,2020-09-04 20:09:55.760,WORKSTATION5.theshire.local,empire_launcher_vbs_2020-09-04160940.json,Defense Evasion,T1027,cybercorp-rule-02,Commande PowerShell encodee en Base64 (-enc),high,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+3,2020-09-04 20:09:55.760,WORKSTATION5.theshire.local,empire_launcher_vbs_2020-09-04160940.json,Execution,T1059.001,cybercorp-rule-03,PowerShell lance par wscript ou cmd,high,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+4,2020-09-04 20:10:01.275,WORKSTATION5.theshire.local,empire_launcher_vbs_2020-09-04160940.json,Credential Access,T1003.001,cybercorp-rule-05,Acces a la memoire de lsass.exe,critical,
+5,2020-09-04 20:10:01.275,WORKSTATION5.theshire.local,empire_launcher_vbs_2020-09-04160940.json,Credential Access,T1003.001,cybercorp-rule-05,Acces a la memoire de lsass.exe,critical,
+6,2020-09-04 20:10:22.845,WORKSTATION5.theshire.local,empire_launcher_vbs_2020-09-04160940.json,Discovery,T1033,cybercorp-rule-04,Decouverte utilisateur via whoami.exe,low,C:\Windows\System32\whoami.exe
+7,2020-08-07 14:32:45.881,WORKSTATION5.theshire.local,empire_mimikatz_logonpasswords_2020-08-07103224.json,Discovery,T1033,cybercorp-rule-04,Decouverte utilisateur via whoami.exe,low,C:\Windows\System32\whoami.exe
+8,2020-08-07 14:32:46.927,WORKSTATION5.theshire.local,empire_mimikatz_logonpasswords_2020-08-07103224.json,Credential Access,T1003.001,cybercorp-rule-05,Acces a la memoire de lsass.exe,critical,
+9,2020-08-07 14:32:46.927,WORKSTATION5.theshire.local,empire_mimikatz_logonpasswords_2020-08-07103224.json,Credential Access,T1003.001,cybercorp-rule-05,Acces a la memoire de lsass.exe,critical,
+10,2020-08-07 14:32:56.540,WORKSTATION5.theshire.local,empire_mimikatz_logonpasswords_2020-08-07103224.json,Credential Access,T1003.001,cybercorp-rule-05,Acces a la memoire de lsass.exe,critical,
+11,2020-08-07 14:33:44.832,WORKSTATION5.theshire.local,empire_mimikatz_logonpasswords_2020-08-07103224.json,Credential Access,T1003.001,cybercorp-rule-05,Acces a la memoire de lsass.exe,critical,
+12,2020-09-20 16:16:56.620,WORKSTATION6.theshire.local,empire_psexec_dcerpc_tcp_svcctl_2020-09-20121608.json,Defense Evasion,T1027,cybercorp-rule-02,Commande PowerShell encodee en Base64 (-enc),high,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+13,2020-09-20 16:16:56.620,WORKSTATION6.theshire.local,empire_psexec_dcerpc_tcp_svcctl_2020-09-20121608.json,Execution,T1059.001,cybercorp-rule-03,PowerShell lance par wscript ou cmd,high,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+14,2020-09-20 16:16:58.794,WORKSTATION5.theshire.local,empire_psexec_dcerpc_tcp_svcctl_2020-09-20121608.json,Lateral Movement,T1021.002,cybercorp-rule-07,Connexion reseau PowerShell vers ports RPC ou SMB,high,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+15,2020-09-20 16:17:02.689,WORKSTATION6.theshire.local,empire_psexec_dcerpc_tcp_svcctl_2020-09-20121608.json,Credential Access,T1003.001,cybercorp-rule-05,Acces a la memoire de lsass.exe,critical,
+16,2020-09-20 16:17:02.689,WORKSTATION6.theshire.local,empire_psexec_dcerpc_tcp_svcctl_2020-09-20121608.json,Credential Access,T1003.001,cybercorp-rule-05,Acces a la memoire de lsass.exe,critical,
+17,2020-09-20 16:17:18.795,WORKSTATION6.theshire.local,empire_psexec_dcerpc_tcp_svcctl_2020-09-20121608.json,Discovery,T1033,cybercorp-rule-04,Decouverte utilisateur via whoami.exe,low,C:\Windows\System32\whoami.exe
+18,2020-09-20 16:17:24.167,WORKSTATION6.theshire.local,empire_psexec_dcerpc_tcp_svcctl_2020-09-20121608.json,Credential Access,T1003.001,cybercorp-rule-05,Acces a la memoire de lsass.exe,critical,
+19,2020-09-20 16:18:19.526,WORKSTATION6.theshire.local,empire_psexec_dcerpc_tcp_svcctl_2020-09-20121608.json,Credential Access,T1003.001,cybercorp-rule-05,Acces a la memoire de lsass.exe,critical,
+20,2020-09-20 16:18:19.526,WORKSTATION6.theshire.local,empire_psexec_dcerpc_tcp_svcctl_2020-09-20121608.json,Credential Access,T1003.001,cybercorp-rule-05,Acces a la memoire de lsass.exe,critical,
+21,2020-09-20 16:18:19.588,WORKSTATION6.theshire.local,empire_psexec_dcerpc_tcp_svcctl_2020-09-20121608.json,Credential Access,T1003.001,cybercorp-rule-05,Acces a la memoire de lsass.exe,critical,
+22,2020-09-20 16:18:19.588,WORKSTATION6.theshire.local,empire_psexec_dcerpc_tcp_svcctl_2020-09-20121608.json,Credential Access,T1003.001,cybercorp-rule-05,Acces a la memoire de lsass.exe,critical,
+23,2020-09-20T16:16:58.214Z,WORKSTATION6.theshire.local,empire_psexec_dcerpc_tcp_svcctl_2020-09-20121608.json,Execution,T1569.002,cybercorp-rule-06,Creation d'un nouveau service Windows,high,
+24,2020-09-20T16:16:58.233Z,WORKSTATION6.theshire.local,empire_psexec_dcerpc_tcp_svcctl_2020-09-20121608.json,Execution,T1569.002,cybercorp-rule-06,Creation d'un nouveau service Windows,high,
