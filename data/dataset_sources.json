@@ -1,0 +1,40 @@
+{
+  "repository": "https://github.com/OTRF/Security-Datasets",
+  "branch": "master",
+  "datasets": [
+    {
+      "scenario": "S1 - Execution initiale (VBS / PowerShell)",
+      "otrf_repository": "https://github.com/OTRF/Security-Datasets",
+      "otrf_path": "datasets/atomic/windows/execution/host/empire_launcher_vbs.zip",
+      "raw_url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/execution/host/empire_launcher_vbs.zip",
+      "local_file": "data/empire_launcher_vbs_2020-09-04160940.json",
+      "mitre_techniques": [
+        "T1059.005",
+        "T1059.001",
+        "T1027",
+        "T1033"
+      ]
+    },
+    {
+      "scenario": "S2 - Acces aux identifiants (LSASS / Mimikatz)",
+      "otrf_repository": "https://github.com/OTRF/Security-Datasets",
+      "otrf_path": "datasets/atomic/windows/credential_access/host/empire_mimikatz_logonpasswords.zip",
+      "raw_url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_mimikatz_logonpasswords.zip",
+      "local_file": "data/empire_mimikatz_logonpasswords_2020-08-07103224.json",
+      "mitre_techniques": [
+        "T1003.001"
+      ]
+    },
+    {
+      "scenario": "S3 - Mouvement lateral (PsExec / DCERPC)",
+      "otrf_repository": "https://github.com/OTRF/Security-Datasets",
+      "otrf_path": "datasets/atomic/windows/lateral_movement/host/empire_psexec_dcerpc_tcp_svcctl.zip",
+      "raw_url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/empire_psexec_dcerpc_tcp_svcctl.zip",
+      "local_file": "data/empire_psexec_dcerpc_tcp_svcctl_2020-09-20121608.json",
+      "mitre_techniques": [
+        "T1569.002",
+        "T1021.002"
+      ]
+    }
+  ]
+}
